@@ -12,6 +12,6 @@ knitr::opts_chunk$set(echo = TRUE)
 #area circulo
 ```{r}
 r<-0.5
-area<-pi*Sr^2
+area<-pi*r^2
 ```
 
