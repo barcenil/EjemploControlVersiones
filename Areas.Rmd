@@ -36,3 +36,11 @@ altura_rectangulo<-5
 area_rectangulo<-base_rectangulo*altura_rectangulo
 ```
 
+#area trapecio
+```{r}
+b_menor<-3  
+B_mayor<-7
+H_altura<-4
+area_trapecio<-((b_menor+B_mayor)*H_altura)/2
+```
+
