@@ -4,8 +4,9 @@ PerimetroCuadrado<-function(L){
 LongitudCircunf<function(R){
   return(2*3.14159* R)
 }
-PerimetroRectangulo<-function(b, h){
-  return(2*(b+h))
+
+PerimetroRectangulo <- function(L, l) {
+  return(2 * (L + l))
 }
 
  
