@@ -29,3 +29,10 @@ areatriangulo<-(base*altura)/2
 
 ```
 
+#area rectangulo
+```{r}
+base_rectangulo<-8  
+altura_rectangulo<-5 
+area_rectangulo<-base_rectangulo*altura_rectangulo
+```
+
