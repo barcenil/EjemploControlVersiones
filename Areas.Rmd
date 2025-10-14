@@ -20,3 +20,12 @@ area<-pi*r^2
 lado<-3
 areacuadrado<-lado^2
 ```
+
+#area triangulo
+```{r}
+base<-4
+altura<-6
+areatriangulo<-(base*altura)/2 
+
+```
+
